@@ -1,0 +1,19 @@
+{
+    "name": "ainiha/praktikum-web-ci4",
+    "description": "Praktikum Web Ainiha - versi CodeIgniter 4",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.1",
+        "codeigniter4/framework": "^4.6.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Config\\": "app/Config/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}

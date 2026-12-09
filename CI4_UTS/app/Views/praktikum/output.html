@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AINH Shift 10 Cipher</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+            color:white;
+            text-align:center;
+            padding-top:50px;
+        }
+
+        .container{
+            width:500px;
+            margin:auto;
+            background:rgba(255,255,255,0.1);
+            padding:20px;
+            border-radius:15px;
+            backdrop-filter: blur(5px);
+        }
+
+        input{
+            width:80%;
+            padding:10px;
+            border:none;
+            border-radius:5px;
+            margin:10px;
+        }
+
+        button{
+            background:#8e44ad;
+            color:white;
+            padding:10px 20px;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        .hasil{
+            margin-top:20px;
+            padding:15px;
+            border-radius:8px;
+            font-weight:bold;
+        }
+
+        .enkripsi{
+            background:#ff9800;
+        }
+
+        .dekripsi{
+            background:#4caf50;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h2>🔐 AINH Shift 10 Cipher</h2>
+
+    <form method="post">
+
+        <input type="text" name="plaintext"
+               placeholder="Masukkan teks..."
+               required>
+
+        <br>
+
+        <button type="submit">Proses</button>
+
+    </form>
+
+<?php
+
+function ainhEncrypt($text)
+{
+    $hasil = "";
+
+    for ($i=0; $i<strlen($text); $i++) {
+
+        $char = $text[$i];
+
+        if (ctype_alpha($char)) {
+
+            $base = ctype_upper($char) ? ord('A') : ord('a');
+
+            $hasil .= chr((ord($char)-$base+10)%26+$base);
+
+        } else {
+
+            $hasil .= $char;
+        }
+    }
+
+    return $hasil;
+}
+
+function ainhDecrypt($text)
+{
+    $hasil = "";
+
+    for ($i=0; $i<strlen($text); $i++) {
+
+        $char = $text[$i];
+
+        if (ctype_alpha($char)) {
+
+            $base = ctype_upper($char) ? ord('A') : ord('a');
+
+            $hasil .= chr((ord($char)-$base-10+26)%26+$base);
+
+        } else {
+
+            $hasil .= $char;
+        }
+    }
+
+    return $hasil;
+}
+
+if(isset($_POST['plaintext'])){
+
+    $plain = strtoupper($_POST['plaintext']);
+
+    $cipher = ainhEncrypt($plain);
+
+    $dekripsi = ainhDecrypt($cipher);
+
+    echo "<div class='hasil enkripsi'>
+            🔒 HASIL ENKRIPSI <br><br>
+            $cipher
+          </div>";
+
+    echo "<div class='hasil dekripsi'>
+            🔓 HASIL DEKRIPSI <br><br>
+            $dekripsi
+          </div>";
+}
+?>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Image & Table </title>
+    </head>
+    <body>
+        <h2>==== Daftar Barang ====</h2>
+        <style> table { width: 50; margin-top: 50px ;}
+            td { padding: 20px; text-align: center; }
+        </style>
+        <table border="1">
+            <caption>Tabel Harga Produk</caption>
+            <tr>
+                <th>Kode Produk</th>
+                <th>Nama Produk</th>
+                <th>Harga</th>
+                <th>Gambar</th>
+            </tr>
+            <tr>
+                <td>P001</td>
+                <td>Kipas Angin</td>
+                <td>400.000</td>
+                <td><img src="kipasangin.jpeg" width="145" height="150"></td>
+            </tr>
+            <tr>
+                <td>P002</td>
+                <td>Lemari Es</td>
+                <td>1.700.000</td>
+                <td><img src="Lemari Es.jpeg" width="145" height="150"></td>
+            </tr>
+            <tr>
+                <td>P003</td>
+                <td>Mesin Cuci</td>
+                <td>200.000</td>
+                <td><img src="mesincuci.jpeg" width="145" height="150"></td>
+            </tr>
+        </table>
+
+        <table border="1">
+            <caption>Latihan Tabel 1</caption>
+            <tr>
+                <th>Kode Produk</th>
+                <th>Nama Produk</th>
+                <th>Harga</th>
+            </tr>
+            <tr>
+                <td>P001</td>
+                <td colspan="2"> kipasangin</td>
+            </tr>
+            <tr>
+                <td rowspan="2"> P002</td>
+                <td>Lemari es</td>
+                <td>1.700.000</td>
+            </tr>
+            <tr>
+                <td>mesincuci</td>
+                <td>200.000</td>
+            </tr>
+            </table>
+
+            <table border="1">
+                <caption>Latihan Tabel 2</caption>
+                <tr>
+                    <th>Kode Produk</th>
+                    <th>Nama Produk</th>
+                    <th>Harga</th>
+                </tr>
+                <tr>
+                    <td>P001</td>
+                    <td>kipasangin</td>
+                    <td rowspan="3">400.000</td>
+                </tr>
+                <tr>
+                    <td>P002</td>
+                    <td>Lemari es</td>
+                    
+                </tr>
+                <tr><td>P003</td>
+                    <td>mesincuci</td>
+                </tr>
+            </table>
+
+            <table border="1">
+                <caption>Latihan Tabel 3</caption>
+                <tr>
+                    <th>Kode Produk</th>
+                    <th>Nama Produk</th>
+                    <th>Harga</th>
+                </tr>
+                <tr>
+                    <td>P001</td>
+                    <td>kipasangin</td>
+                    <td>400.000</td>
+                </tr>
+                <tr>
+                    <td colspan="3">Lemari es</td>
+                </tr>
+                <tr><td>P003</td>
+                    <td>mesincuci</td>
+                    <td>200.000</td>
+                </tr>
+            </table>
+
+            <table border="1">
+                <caption>Latihan Tabel 4</caption>
+                <tr>
+                    <th>Kode Produk</th>
+                    <th>Nama Produk</th>
+                    <th>Harga</th>
+                </tr>
+                <tr>
+                    <td>P001</td>
+                    <td>kipasangin</td>
+                    <td>400.000</td>
+                </tr>
+                <tr>
+                    <td>P002</td>
+                    <td>Lemari es</td>
+                    <td>1.700.000</td>
+                </tr>
+                <tr>
+                    <td colspan="3">mesincuci</td>
+                    
+                </tr>
+            </table>
+
+            <table border="1">
+                <caption>Latihan Tabel 5</caption>
+                <tr>
+                    <th>Kode Produk</th>
+                    <th>Nama Produk</th>
+                    <th>Harga</th>
+                </tr>
+                <tr>
+                    <td>P001</td>
+                    <td rowspan="2">mesincuci</td>
+                    <td>400.000</td>
+                </tr>
+                <tr>
+                    <td>P003</td>
+                    <td>200.000</td>
+                </tr>
+                
+            </table>
+    </body>
+</html>
